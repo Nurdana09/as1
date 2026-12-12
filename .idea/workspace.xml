@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6c3c35aa-cbd3-4353-a105-8a9375672222" name="Changes" comment="" />
+    <list default="true" id="6c3c35aa-cbd3-4353-a105-8a9375672222" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -15,23 +17,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="1.000000071884863" />
+      <entry key="MS500" value="1.0510639905925752" />
+      <entry key="S2" value="1.7822674284973115" />
+      <entry key="S5" value="2.3714111490648397" />
+      <entry key="S10" value="2.655641804770767" />
+      <entry key="S30" value="2.8834535449787926" />
+      <entry key="S60" value="3.013199543928999" />
+      <entry key="M2" value="3.243091350602988" />
+      <entry key="M5" value="3.5835560184892272" />
+      <entry key="M10" value="3.7657979507947137" />
+      <entry key="M15" value="3.837415517176851" />
+      <entry key="M30" value="3.915294990929013" />
+      <entry key="H1" value="3.9567571460331923" />
+      <entry key="H2" value="3.9781511638951272" />
+      <entry key="H4" value="3.9890181155185966" />
+      <entry key="D1" value="3.9981616518042937" />
+      <entry key="W1" value="3.9997371813848948" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -53,23 +55,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.0" />
-      <entry key="M10" value="1.0" />
-      <entry key="M15" value="1.0" />
-      <entry key="M30" value="1.0" />
-      <entry key="H1" value="1.0" />
-      <entry key="H2" value="1.0" />
-      <entry key="H4" value="1.0" />
-      <entry key="D1" value="1.0" />
-      <entry key="W1" value="1.0" />
+      <entry key="MS100" value="0.48632751764279863" />
+      <entry key="MS500" value="0.9010738239380554" />
+      <entry key="S2" value="1.5921703238399536" />
+      <entry key="S5" value="2.2224348003191055" />
+      <entry key="S10" value="2.56095310709057" />
+      <entry key="S30" value="2.8436851489046013" />
+      <entry key="S60" value="2.9739017119046274" />
+      <entry key="M2" value="3.1940951073220454" />
+      <entry key="M5" value="3.543987178056132" />
+      <entry key="M10" value="3.7404020018841804" />
+      <entry key="M15" value="3.8189922638093177" />
+      <entry key="M30" value="3.905265697596988" />
+      <entry key="H1" value="3.951523647339645" />
+      <entry key="H2" value="3.9754777987465504" />
+      <entry key="H4" value="3.987667034728097" />
+      <entry key="D1" value="3.9979344508828816" />
+      <entry key="W1" value="3.9997046743452787" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
